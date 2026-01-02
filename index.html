@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://kit.fontawesome.com/dbad274f6c.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!--*********************** NAVBAR *******************************-->
+    <nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+      <a class="navbar-brand container-fluid">Shoppingcart</a>
+    </nav>
+    <!--*********************** TOTAL PRICE *******************************-->
+    <div class="container text-center">
+      <h1>Total price: <span id="totalPrice">0</span> DT</h1>
+    </div>
+    <!--*********************** CARDS *******************************-->
+    <div class="container d-flex justify-content-center gap-5 flex-wrap py-2">
+      <div class="card" style="width: 18rem">
+        <img
+          src="https://fr.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-sneaker-lv-trainer--BM9U5PMI20_PM2_Front%20view.png?wid=1090&hei=1090"
+          class="card-img-top"
+          alt="..."
+        />
+        <div class="card-body">
+          <h5 class="card-title">LV</h5>
+          <p class="card-text">Sneaker LV trainer blue color</p>
+          <h5>Price: <span class="unitPrice">3000</span> DT</h5>
+
+          <div
+            class="d-flex justify-content-center align-items-center gap-2 py-2"
+          >
+            <i class="fa-solid fa-circle-minus"></i>
+            <span class="quantity">0</span>
+            <i class="fa-solid fa-circle-plus"></i>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <i class="fa-solid fa-trash-can"></i>
+            <i class="fa-solid fa-heart"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem">
+        <img
+          src="https://assets.christiandior.com/is/image/diorprod/3SH129ABSH900_E03?$default_GHC$&crop=360,513,1280,1047&wid=1024&hei=1107&scale=0.4843&bfc=on&qlt=85"
+          class="card-img-top"
+          alt="..."
+        />
+        <div class="card-body">
+          <h5 class="card-title">Dior</h5>
+          <p class="card-text">B23 League High-Top Sneaker</p>
+          <h5>Price: <span class="unitPrice">4000</span> DT</h5>
+
+          <div
+            class="d-flex justify-content-center align-items-center gap-2 py-2"
+          >
+            <i class="fa-solid fa-circle-minus"></i>
+            <span class="quantity">0</span>
+            <i class="fa-solid fa-circle-plus"></i>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <i class="fa-solid fa-trash-can"></i>
+            <i class="fa-solid fa-heart"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem">
+        <img
+          src="https://valentino-cdn.thron.com/delivery/public/image/valentino/4493ebe7-3a63-4874-bd08-0897617c099d/ihqstx/std/2000x0/Calfskin-Open-Sneaker?quality=80&size=35&format=auto"
+          class="card-img-top"
+          alt="..."
+        />
+        <div class="card-body">
+          <h5 class="card-title">Valentino</h5>
+          <p class="card-text">Calfskin Open Sneaker</p>
+          <h5>Price: <span class="unitPrice">1500</span> DT</h5>
+
+          <div
+            class="d-flex justify-content-center align-items-center gap-2 py-2"
+          >
+            <i class="fa-solid fa-circle-minus"></i>
+            <span class="quantity">0</span>
+            <i class="fa-solid fa-circle-plus"></i>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <i class="fa-solid fa-trash-can"></i>
+            <i class="fa-solid fa-heart"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+    <script src="functions.js"></script>
+  </body>
+</html>

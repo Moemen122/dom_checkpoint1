@@ -1,0 +1,52 @@
+/* Icons */
+.fa-circle-minus,
+.fa-circle-plus {
+  font-size: 24px;
+  color: #333;
+}
+
+.quantity {
+  font-size: 26px;
+  margin: 0 8px;
+}
+
+i {
+  cursor: pointer;
+}
+
+/* Small hover feedback */
+.fa-circle-minus:hover,
+.fa-circle-plus:hover,
+.fa-trash-can:hover,
+.fa-heart:hover {
+  color: #0d6efd;
+}
+
+/* Trash & heart */
+.fa-trash-can,
+.fa-heart {
+  font-size: 26px;
+}
+
+/* Card image */
+.card-img-top {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* Card improvement */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Price */
+.unitPrice {
+  font-weight: bold;
+}
+
+/* Total price */
+#totalPrice {
+  font-weight: bold;
+}
